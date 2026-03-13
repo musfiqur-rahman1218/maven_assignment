@@ -3,3 +3,4 @@ target/
 *.iml
 *.class
 Assignment_maven_2026.pdf
+generate_pdf.py
